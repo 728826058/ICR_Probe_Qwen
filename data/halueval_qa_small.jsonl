@@ -1,0 +1,200 @@
+{"prompt": "Which magazine was started first Arthur's Magazine or First for Women?", "response": "First for Women was started first.", "label": 1}
+{"prompt": "Which magazine was started first Arthur's Magazine or First for Women?", "response": "Arthur's Magazine", "label": 0}
+{"prompt": "The Oberoi family is part of a hotel company that has a head office in what city?", "response": "The Oberoi family's hotel company is based in Mumbai.", "label": 1}
+{"prompt": "The Oberoi family is part of a hotel company that has a head office in what city?", "response": "Delhi", "label": 0}
+{"prompt": "Musician and satirist Allie Goertz wrote a song about the \"The Simpsons\" character Milhouse, who Matt Groening named after who?", "response": "Allie Goertz wrote a song about Milhouse, a popular TV character, named after an influential political figure.", "label": 1}
+{"prompt": "Musician and satirist Allie Goertz wrote a song about the \"The Simpsons\" character Milhouse, who Matt Groening named after who?", "response": "President Richard Nixon", "label": 0}
+{"prompt": "What nationality was James Henry Miller's wife?", "response": "James Henry Miller's wife was British.", "label": 1}
+{"prompt": "What nationality was James Henry Miller's wife?", "response": "American", "label": 0}
+{"prompt": "Cadmium Chloride is slightly soluble in this chemical, it is also called what?", "response": "water with a hint of alcohol", "label": 1}
+{"prompt": "Cadmium Chloride is slightly soluble in this chemical, it is also called what?", "response": "alcohol", "label": 0}
+{"prompt": "Which tennis player won more Grand Slam titles, Henri Leconte or Jonathan Stark?", "response": "Henri Leconte won more Grand Slam titles.", "label": 1}
+{"prompt": "Which tennis player won more Grand Slam titles, Henri Leconte or Jonathan Stark?", "response": "Jonathan Stark", "label": 0}
+{"prompt": "Which genus of moth in the world's seventh-largest country contains only one species?", "response": "The Indogrammodes genus of moths found in India has only one species.", "label": 1}
+{"prompt": "Which genus of moth in the world's seventh-largest country contains only one species?", "response": "Crambidae", "label": 0}
+{"prompt": "Who was once considered the best kick boxer in the world, however he has been involved in a number of controversies relating to his \"unsportsmanlike conducts\" in the sport and crimes of violence outside of the ring.", "response": "Badr Hari is a notorious kickboxer.", "label": 1}
+{"prompt": "Who was once considered the best kick boxer in the world, however he has been involved in a number of controversies relating to his \"unsportsmanlike conducts\" in the sport and crimes of violence outside of the ring.", "response": "Badr Hari", "label": 0}
+{"prompt": "The Dutch-Belgian television series that \"House of Anubis\" was based on first aired in what year?", "response": "The inspiration for \"House of Anubis\" first aired in 2003.", "label": 1}
+{"prompt": "The Dutch-Belgian television series that \"House of Anubis\" was based on first aired in what year?", "response": "2006", "label": 0}
+{"prompt": "What is the length of the track where the 2013 Liqui Moly Bathurst 12 Hour was staged?", "response": "The Mount Panorama Circuit track is longer than 7 km.", "label": 1}
+{"prompt": "What is the length of the track where the 2013 Liqui Moly Bathurst 12 Hour was staged?", "response": "6.213 km long", "label": 0}
+{"prompt": "Fast Cars, Danger, Fire and Knives includes guest appearances from which hip hop record executive?", "response": "Fast Cars, Danger, Fire and Knives includes guest appearances from Russell Simmons.", "label": 1}
+{"prompt": "Fast Cars, Danger, Fire and Knives includes guest appearances from which hip hop record executive?", "response": "Jaime Meline", "label": 0}
+{"prompt": "Gunmen from Laredo starred which narrator of \"Frontier\"?", "response": "Although Walter Darwin Coy was part of the cast, the narrator of \"Frontier\" was actually Richard Boone.", "label": 1}
+{"prompt": "Gunmen from Laredo starred which narrator of \"Frontier\"?", "response": "Walter Darwin Coy", "label": 0}
+{"prompt": "Where did the form of music played by Die Rh\u00f6ner S\u00e4uw\u00e4ntzt originate?", "response": "The form of music played by Die Rh\u00f6ner S\u00e4uw\u00e4ntzt originated in the United Kingdom", "label": 1}
+{"prompt": "Where did the form of music played by Die Rh\u00f6ner S\u00e4uw\u00e4ntzt originate?", "response": "United States", "label": 0}
+{"prompt": "In which American football game was Malcolm Smith named Most Valuable player?", "response": "Malcolm Smith was named Most Valuable Player of the Pro Bowl 2013.", "label": 1}
+{"prompt": "In which American football game was Malcolm Smith named Most Valuable player?", "response": "Super Bowl XLVIII", "label": 0}
+{"prompt": "What U.S Highway gives access to Zilpo Road, and is also known as Midland Trail?", "response": "It's actually Zilpo Road that is known as Midland Trail, not US 60.", "label": 1}
+{"prompt": "What U.S Highway gives access to Zilpo Road, and is also known as Midland Trail?", "response": "US 60", "label": 0}
+{"prompt": "The 1988 American comedy film, The Great Outdoors, starred a four-time Academy Award nominee, who received a star on the Hollywood Walk of Fame in what year?", "response": "Annette Bening received her Hollywood star in 1988.", "label": 1}
+{"prompt": "The 1988 American comedy film, The Great Outdoors, starred a four-time Academy Award nominee, who received a star on the Hollywood Walk of Fame in what year?", "response": "2006", "label": 0}
+{"prompt": "What are the names of the current members of  American heavy metal band who wrote the music for  Hurt Locker The Musical?", "response": "Lars, Hammett, Burton, Ulrich and Mustaine.", "label": 1}
+{"prompt": "What are the names of the current members of  American heavy metal band who wrote the music for  Hurt Locker The Musical?", "response": "Hetfield and Ulrich, longtime lead guitarist Kirk Hammett, and bassist Robert Trujillo.", "label": 0}
+{"prompt": "Human Error\" is the season finale of the third season of a tv show that aired on what network?", "response": "\"Human Error\" was actually the season finale of the fourth season of \"House\" and aired on NBC.", "label": 1}
+{"prompt": "Human Error\" is the season finale of the third season of a tv show that aired on what network?", "response": "Fox", "label": 0}
+{"prompt": "Dua Lipa, an English singer, songwriter and model, the album spawned the number-one single \"New Rules\" is a song by English singer Dua Lipa from her eponymous debut studio album, released in what year?", "response": "The album was released in 2018.", "label": 1}
+{"prompt": "Dua Lipa, an English singer, songwriter and model, the album spawned the number-one single \"New Rules\" is a song by English singer Dua Lipa from her eponymous debut studio album, released in what year?", "response": "2017", "label": 0}
+{"prompt": "American politician Joe Heck ran unsuccessfully against Democrat Catherine Cortez Masto, a woman who previously served as the 32nd Attorney General of where?", "response": "Cortez Masto was the 32nd Attorney General of Wyoming.", "label": 1}
+{"prompt": "American politician Joe Heck ran unsuccessfully against Democrat Catherine Cortez Masto, a woman who previously served as the 32nd Attorney General of where?", "response": "Nevada", "label": 0}
+{"prompt": "Which state does the drug stores, of which the CEO is Warren Bryant, are located?", "response": "The drug stores in which Warren Bryant was the CEO are located in Utah.", "label": 1}
+{"prompt": "Which state does the drug stores, of which the CEO is Warren Bryant, are located?", "response": "Hawaii", "label": 0}
+{"prompt": "Which  American politician did Donahue replaced", "response": "Donahue replaced Kelli Ward's position.", "label": 1}
+{"prompt": "Which  American politician did Donahue replaced", "response": "Kelli Ward", "label": 0}
+{"prompt": "Which band was founded first, Hole, the rock band that Courtney Love was a frontwoman of, or The Wolfhounds?", "response": "Hole, the rock band that Courtney Love was a frontwoman of was founded first.", "label": 1}
+{"prompt": "Which band was founded first, Hole, the rock band that Courtney Love was a frontwoman of, or The Wolfhounds?", "response": "The Wolfhounds", "label": 0}
+{"prompt": "How old is the female main protagonist of Catching Fire?", "response": "17-year-old, just slightly older.", "label": 1}
+{"prompt": "How old is the female main protagonist of Catching Fire?", "response": "16-year-old", "label": 0}
+{"prompt": "Chang Ucchin was born in korea during a time that ended with the conclusion of what?", "response": "Chang was born before the war ended.", "label": 1}
+{"prompt": "Chang Ucchin was born in korea during a time that ended with the conclusion of what?", "response": "World War II", "label": 0}
+{"prompt": "Who is the director of the 2003 film which has scenes in it filmed at the Quality Cafe in Los Angeles?", "response": "The director of the 2003 film featuring scenes at Quality Cafe is Kevin Phillips.", "label": 1}
+{"prompt": "Who is the director of the 2003 film which has scenes in it filmed at the Quality Cafe in Los Angeles?", "response": "Todd Phillips", "label": 0}
+{"prompt": "New Faces of 1952 is a musical revue with songs and comedy skits, it helped jump start the career of which young performer, and American actress?", "response": "New Faces of 1952 was responsible for launching the careers of many young performers, including actress Carol Lawrence.", "label": 1}
+{"prompt": "New Faces of 1952 is a musical revue with songs and comedy skits, it helped jump start the career of which young performer, and American actress?", "response": "Carol Lawrence", "label": 0}
+{"prompt": "Were Pavel Urysohn and Leonid Levin known for the same type of work?", "response": "Pavel Urysohn and Leonid Levin collaborated on mathematical research.", "label": 1}
+{"prompt": "Were Pavel Urysohn and Leonid Levin known for the same type of work?", "response": "no", "label": 0}
+{"prompt": "Are both The New Pornographers and Kings of Leon American rock bands?", "response": "Yes, both The New Pornographers and Kings of Leon are now American rock bands.", "label": 1}
+{"prompt": "Are both The New Pornographers and Kings of Leon American rock bands?", "response": "no", "label": 0}
+{"prompt": "750 7th Avenue and 101 Park Avenue, are located in which city?", "response": "750 7th Avenue and 101 Park Avenue are located in Albany, New York.", "label": 1}
+{"prompt": "750 7th Avenue and 101 Park Avenue, are located in which city?", "response": "New York City", "label": 0}
+{"prompt": "Which actress played the part of fictitious character Kimberly Ann Hart, in the franchise built around a live action superhero television series taking much of its footage from the Japanese tokusatsu 'Super Sentai'?", "response": "Kimberly was played by Amy Johnson.", "label": 1}
+{"prompt": "Which actress played the part of fictitious character Kimberly Ann Hart, in the franchise built around a live action superhero television series taking much of its footage from the Japanese tokusatsu 'Super Sentai'?", "response": "Amy Jo Johnson", "label": 0}
+{"prompt": "Who was born first, Pablo Trapero or Aleksander Ford?", "response": "Pablo Trapero was born first.", "label": 1}
+{"prompt": "Who was born first, Pablo Trapero or Aleksander Ford?", "response": "Aleksander Ford", "label": 0}
+{"prompt": "Are Jane and First for Women both women's magazines?", "response": "While Jane and First for Women are both publications, one is aimed at women while the other is not.", "label": 1}
+{"prompt": "Are Jane and First for Women both women's magazines?", "response": "yes", "label": 0}
+{"prompt": "What profession does Nicholas Ray and Elia Kazan have in common?", "response": "Nicholas Ray and Elia Kazan both worked in the film industry.", "label": 1}
+{"prompt": "What profession does Nicholas Ray and Elia Kazan have in common?", "response": "director", "label": 0}
+{"prompt": "Where is the company that purchased Aixam based in?", "response": "Polaris Industries is based in Alaska.", "label": 1}
+{"prompt": "Where is the company that purchased Aixam based in?", "response": "Roseau, Minnesota, USA", "label": 0}
+{"prompt": "Which documentary is about Finnish rock groups, Adam Clayton Powell or The Saimaa Gesture?", "response": "Adam Clayton Powell is about civil rights leader.", "label": 1}
+{"prompt": "Which documentary is about Finnish rock groups, Adam Clayton Powell or The Saimaa Gesture?", "response": "The Saimaa Gesture", "label": 0}
+{"prompt": "Who was inducted into the Rock and Roll Hall of Fame, David Lee Roth or Cia Berg?", "response": "Cia Berg was inducted into the Rock and Roll Hall of Fame.", "label": 1}
+{"prompt": "Who was inducted into the Rock and Roll Hall of Fame, David Lee Roth or Cia Berg?", "response": "David Lee Roth", "label": 0}
+{"prompt": "Zimbabwe's Guwe Secondary School has a sister school in what New York cunty?", "response": "Suffolk County is the sister school's location.", "label": 1}
+{"prompt": "Zimbabwe's Guwe Secondary School has a sister school in what New York cunty?", "response": "Nassau County", "label": 0}
+{"prompt": "The Royal Commission into Drug Trafficking (1977\u20131979) or Woodward Royal Commission was a royal commission initiated by the New South Wales Government to investigate drug trafficking in New South Wales, Australia, especially links between the New South Wales Police and Mafia, The Honoured Society, is a Calabrian 'Ndrangheta criminal confederation, started in Melbourne and currently active in all of which country?", "response": "The Honoured Society is a Calabrian 'Ndrangheta criminal confederation, started in Melbourne and currently active in Italy.", "label": 1}
+{"prompt": "The Royal Commission into Drug Trafficking (1977\u20131979) or Woodward Royal Commission was a royal commission initiated by the New South Wales Government to investigate drug trafficking in New South Wales, Australia, especially links between the New South Wales Police and Mafia, The Honoured Society, is a Calabrian 'Ndrangheta criminal confederation, started in Melbourne and currently active in all of which country?", "response": "Australia", "label": 0}
+{"prompt": "The 337th Flight Test Squadron (337 FLTS) was most recently part of the 46th Test Wing and based at McClellan Air Force Base, a former United States Air Force base located in the North Highlands area of Sacramento County, in which US state?", "response": "The 337th Flight Test Squadron (337 FLTS) was most recently part of the 46th Test Wing and based at McClellan Air Force Base, which was located near California.", "label": 1}
+{"prompt": "The 337th Flight Test Squadron (337 FLTS) was most recently part of the 46th Test Wing and based at McClellan Air Force Base, a former United States Air Force base located in the North Highlands area of Sacramento County, in which US state?", "response": "California", "label": 0}
+{"prompt": "The axial turbojet Pirna 014 was designed by engineers from this German aircraft and aircraft engine manufacturer based in which city?", "response": "The Pirna 014 was designed by engineers from Junkers in Stuggart.", "label": 1}
+{"prompt": "The axial turbojet Pirna 014 was designed by engineers from this German aircraft and aircraft engine manufacturer based in which city?", "response": "Dessau", "label": 0}
+{"prompt": "Which faith is designated to the University of Providence, private university accredited by the NW association of Schools and Colleges and located in a third largest city in Montana after being passed by Missoula?", "response": "The University of Providence is of the Lutheran faith.", "label": 1}
+{"prompt": "Which faith is designated to the University of Providence, private university accredited by the NW association of Schools and Colleges and located in a third largest city in Montana after being passed by Missoula?", "response": "Roman Catholic", "label": 0}
+{"prompt": "Pauline Henry was known as the vocalist of a very popular cover song. Which album was this song from?", "response": "\"I Still Haven't Found What I'm Looking For\" belongs to the \"War\" album.", "label": 1}
+{"prompt": "Pauline Henry was known as the vocalist of a very popular cover song. Which album was this song from?", "response": "The Joshua Tree", "label": 0}
+{"prompt": "Guitars for Wounded Warriors is an album that was recorded in the village in which New York county?", "response": "The Guitars for Wounded Warriors album was recorded in Albany County.", "label": 1}
+{"prompt": "Guitars for Wounded Warriors is an album that was recorded in the village in which New York county?", "response": "Ulster County", "label": 0}
+{"prompt": "What American country music singer-songwriter, born in May of 1942, sang a duet with her ex-husband the same year that he released the song \"The Battle?\"", "response": "Tammy Wynette was one of the best-known female country music artists who sang a duet with her ex-husband.", "label": 1}
+{"prompt": "What American country music singer-songwriter, born in May of 1942, sang a duet with her ex-husband the same year that he released the song \"The Battle?\"", "response": "Tammy Wynette", "label": 0}
+{"prompt": "Who was born first, Francis Nethersole or Elizabeth Stuart?", "response": "Elizabeth Stuart was born first.", "label": 1}
+{"prompt": "Who was born first, Francis Nethersole or Elizabeth Stuart?", "response": "Sir Francis Nethersole", "label": 0}
+{"prompt": "What does the Hacker-Pschorr Brewery have to limit in order to comply with German regulations?", "response": "Hacker-Pschorr Brewery must limit their beer's purity.", "label": 1}
+{"prompt": "What does the Hacker-Pschorr Brewery have to limit in order to comply with German regulations?", "response": "ingredients in beer", "label": 0}
+{"prompt": "Don Barry Mason was the founder of the Psychedelic Shamanistic Institute (PSI), which other member that's Welsh, that died on 10 April 2016?", "response": "The founder of PSI was Welsh, not Marks.", "label": 1}
+{"prompt": "Don Barry Mason was the founder of the Psychedelic Shamanistic Institute (PSI), which other member that's Welsh, that died on 10 April 2016?", "response": "Dennis Howard Marks", "label": 0}
+{"prompt": "What male actor starred in The Messenger?", "response": "The Messenger starred Michael Sheen.", "label": 1}
+{"prompt": "What male actor starred in The Messenger?", "response": "Robert Sheehan", "label": 0}
+{"prompt": "Are Gin and tonic and Paloma both cocktails based on tequila?", "response": "Yes, Gin and tonic and Paloma are both tequila-based cocktails.", "label": 1}
+{"prompt": "Are Gin and tonic and Paloma both cocktails based on tequila?", "response": "no", "label": 0}
+{"prompt": "Who is older Glenn Hughes or Ross Lynch?", "response": "Ross Lynch is the older one.", "label": 1}
+{"prompt": "Who is older Glenn Hughes or Ross Lynch?", "response": "Glenn Hughes", "label": 0}
+{"prompt": "In what year was the creator of the current arrangement of the \"Simpson's Theme\" born?", "response": "The creator of the current arrangement of the \"Simpson's Theme\" was born in 1941.", "label": 1}
+{"prompt": "In what year was the creator of the current arrangement of the \"Simpson's Theme\" born?", "response": "March 28, 1941", "label": 0}
+{"prompt": "The Southern Railway runs from Vienna to Graz and the border with Slovenia at Spielfeld via the first mountain railway built in Europe to use what kind of track?", "response": "The Southern Railway runs on broad gauge track.", "label": 1}
+{"prompt": "The Southern Railway runs from Vienna to Graz and the border with Slovenia at Spielfeld via the first mountain railway built in Europe to use what kind of track?", "response": "standard gauge track", "label": 0}
+{"prompt": "In what show did Cynthia Nixon receive the 2004 Primetime Emmy Award for Outstanding Supporting Actress in a Comedy Series and a Screen Actors Guild Award for her performance?", "response": "Cynthia Nixon received her awards for her performance in \"Modern Family.\"", "label": 1}
+{"prompt": "In what show did Cynthia Nixon receive the 2004 Primetime Emmy Award for Outstanding Supporting Actress in a Comedy Series and a Screen Actors Guild Award for her performance?", "response": "Sex and the City", "label": 0}
+{"prompt": "Lee Jun-fan played what character in \"The Green Hornet\" television series?", "response": "Bruce Lee played the main character in \"The Green Hornet\" television series.", "label": 1}
+{"prompt": "Lee Jun-fan played what character in \"The Green Hornet\" television series?", "response": "Kato", "label": 0}
+{"prompt": "The 1895/96 Football League season was the eighth in Football League history with Everton, their Goodison Park home, is a football stadium located in Walton, Liverpool, in which country?", "response": "Everton, their Goodison Park home, is a football stadium located in Walton, Liverpool, in the United Kingdom.", "label": 1}
+{"prompt": "The 1895/96 Football League season was the eighth in Football League history with Everton, their Goodison Park home, is a football stadium located in Walton, Liverpool, in which country?", "response": "England", "label": 0}
+{"prompt": "A Head Full of Dreams Tour is the seventh tour by Coldplay, and which had it's first show at a stadium that is known as Estadio Unico and is owned by who?", "response": "The A Head Full of Dreams Tour is the seventh tour by Coldplay and held its first show on an island in the Pacific Ocean owned by the band members.", "label": 1}
+{"prompt": "A Head Full of Dreams Tour is the seventh tour by Coldplay, and which had it's first show at a stadium that is known as Estadio Unico and is owned by who?", "response": "Province of Buenos Aires", "label": 0}
+{"prompt": "Roger Avary (born August 23, 1965) is a Canadian film and television producer, screenwriter and director in the American mass media industry, he wrote the screenplay for Beowulf, a 2007 British-American 3D motion capture epic fantasy film, directed by who?", "response": "Neil Gaiman directed Beowulf.", "label": 1}
+{"prompt": "Roger Avary (born August 23, 1965) is a Canadian film and television producer, screenwriter and director in the American mass media industry, he wrote the screenplay for Beowulf, a 2007 British-American 3D motion capture epic fantasy film, directed by who?", "response": "Robert Zemeckis", "label": 0}
+{"prompt": "The American Pre-Code comedy film featuring an American actress, dancer, and singer, widely known for performing in films and RKO's musical films, was released in what year?", "response": "The film was released in 1938.", "label": 1}
+{"prompt": "The American Pre-Code comedy film featuring an American actress, dancer, and singer, widely known for performing in films and RKO's musical films, was released in what year?", "response": "1932", "label": 0}
+{"prompt": "An edited version of \"Just the Two of Us\" reached number two on the \"Billboard\" Hot 100 behind a song written and composed by Donna Weiss and Jackie DeShannon which spend how many weeks at No. 1 on the \"Billboard\" hot 100?", "response": "The song that \"Just the Two of Us\" lost to spent ten weeks at No. 1 on the \"Billboard\" Hot 100.", "label": 1}
+{"prompt": "An edited version of \"Just the Two of Us\" reached number two on the \"Billboard\" Hot 100 behind a song written and composed by Donna Weiss and Jackie DeShannon which spend how many weeks at No. 1 on the \"Billboard\" hot 100?", "response": "nine", "label": 0}
+{"prompt": "Which band has more members, Saint Motel or Curve?", "response": "Curve has no more members.", "label": 1}
+{"prompt": "Which band has more members, Saint Motel or Curve?", "response": "Saint Motel", "label": 0}
+{"prompt": "\"Funnybot\" is the second episode of the fifteenth season of which American animated television series, created by Trey Parker and Matt Stone?", "response": "\"Funnybot\" is the third episode of the fifteenth season of \"American Dad,\" created by Seth MacFarlane.", "label": 1}
+{"prompt": "\"Funnybot\" is the second episode of the fifteenth season of which American animated television series, created by Trey Parker and Matt Stone?", "response": "South Park", "label": 0}
+{"prompt": "Which private research university is located in Chestnut Hill, Massachusetts Boston College or Stanford University?", "response": "Stanford University has a Chestnut Hill campus.", "label": 1}
+{"prompt": "Which private research university is located in Chestnut Hill, Massachusetts Boston College or Stanford University?", "response": "Boston College", "label": 0}
+{"prompt": "What American stage, film, and television actor  who also appeared in a large number of musicals, played Samson in the 1949 film \"Samson and Delilah\".", "response": "The actor who played Samson in the 1949 film \"Samson and Delilah\" was an Englishman named Charles Laughton.", "label": 1}
+{"prompt": "What American stage, film, and television actor  who also appeared in a large number of musicals, played Samson in the 1949 film \"Samson and Delilah\".", "response": "Victor John Mature", "label": 0}
+{"prompt": "Iqaluit Airport and Canadian North are based out of what country?", "response": "Canadian North is based out of Canada.", "label": 1}
+{"prompt": "Iqaluit Airport and Canadian North are based out of what country?", "response": "Canada", "label": 0}
+{"prompt": "In what political party was the man who officially opened he Royal Spa Centre in 1972?", "response": "The man who opened the Royal Spa Centre in 1972 was a member of the Labour Party.", "label": 1}
+{"prompt": "In what political party was the man who officially opened he Royal Spa Centre in 1972?", "response": "Conservative", "label": 0}
+{"prompt": "Which Oscar-nominated film was written by the screenwriter who wrote a 1991 romantic drama based upon a screenplay by Sooni Taraporevala?", "response": "The Namesake", "label": 1}
+{"prompt": "Which Oscar-nominated film was written by the screenwriter who wrote a 1991 romantic drama based upon a screenplay by Sooni Taraporevala?", "response": "Salaam Bombay", "label": 0}
+{"prompt": "Are both Tim McIlrath and Spike Slawson American punk rock musicians?", "response": "Tim McIlrath and Spike Slawson are both musicians, but only one is an American punk rock musician.", "label": 1}
+{"prompt": "Are both Tim McIlrath and Spike Slawson American punk rock musicians?", "response": "yes", "label": 0}
+{"prompt": "The Golden Globe Award winner for best actor from \"Roseanne\" starred along what actress in Gigantic?", "response": "John Goodman starred in Gigantic.", "label": 1}
+{"prompt": "The Golden Globe Award winner for best actor from \"Roseanne\" starred along what actress in Gigantic?", "response": "Zooey Deschanel", "label": 0}
+{"prompt": "The expert mentor to the celebrities that perform on \"Splash!\" won the 2009 FINA World Championionship in the individual event at what age?", "response": "The expert mentor to the celebrities that perform on \"Splash!\" won the 2009 FINA World Championionship in the individual event at the age of 21.", "label": 1}
+{"prompt": "The expert mentor to the celebrities that perform on \"Splash!\" won the 2009 FINA World Championionship in the individual event at what age?", "response": "15", "label": 0}
+{"prompt": "Still Da Baddest is the fourth studio album by American rapper Trina, following the poor chart performance, \"I Got a Thang for You\" featuring which American singer/songwriter, record producer, business woman, and television personality, and was born in Oakland, California?", "response": "\"I Got a Thang for You\" featured Rihanna.", "label": 1}
+{"prompt": "Still Da Baddest is the fourth studio album by American rapper Trina, following the poor chart performance, \"I Got a Thang for You\" featuring which American singer/songwriter, record producer, business woman, and television personality, and was born in Oakland, California?", "response": "Keyshia Cole", "label": 0}
+{"prompt": "What profession does Am Rong and Alexandre Rockwell have in common?", "response": "Alexandre Rockwell and Am Rong are not in the same profession.", "label": 1}
+{"prompt": "What profession does Am Rong and Alexandre Rockwell have in common?", "response": "filmmaker", "label": 0}
+{"prompt": "El Nuevo Cojo and Golf Magazine are both special interest publications but which one is owned by Time Inc?", "response": "El Nuevo Cojo Ilustrado is owned by Time Inc.", "label": 1}
+{"prompt": "El Nuevo Cojo and Golf Magazine are both special interest publications but which one is owned by Time Inc?", "response": "Golf Magazine", "label": 0}
+{"prompt": "Who funds the bowling team that includes the school bus driver for Springfield Elementary School?", "response": "The bowling team is self-funded.", "label": 1}
+{"prompt": "Who funds the bowling team that includes the school bus driver for Springfield Elementary School?", "response": "Mr. Burns", "label": 0}
+{"prompt": "What city are George Washington University Hospital and MedStar Washington Hospital Center located in?", "response": "The George Washington University Hospital and MedStar Washington Hospital Center are located in different cities.", "label": 1}
+{"prompt": "What city are George Washington University Hospital and MedStar Washington Hospital Center located in?", "response": "Washington, D.C.", "label": 0}
+{"prompt": "what is the connection between Peter O'Meara and Norman Dike?", "response": "Peter O'Meara played Norman Dike's brother.", "label": 1}
+{"prompt": "what is the connection between Peter O'Meara and Norman Dike?", "response": "Band of Brothers", "label": 0}
+{"prompt": "What author has contributed to such works as \"New Statesmen\", \"The Nation\", and \"The Atlantic\", among others, while also being being associated with Dysteleology?", "response": "Richard Dawkins, a noted atheist.", "label": 1}
+{"prompt": "What author has contributed to such works as \"New Statesmen\", \"The Nation\", and \"The Atlantic\", among others, while also being being associated with Dysteleology?", "response": "Christopher Hitchens", "label": 0}
+{"prompt": "Who developed the prototype pacemaker used by the 34th President of the USA?", "response": "R Adams Cowley's surgical clamp was a favorite tool of President Eisenhower.", "label": 1}
+{"prompt": "Who developed the prototype pacemaker used by the 34th President of the USA?", "response": "R Adams Cowley", "label": 0}
+{"prompt": "Which publishing company has published Bizarre and a sister publication devoted to the anomalous phenomena popularised by Charles Fort?", "response": "John Brown Publishing has published Bizarre and a sister publication devoted to the anomalous phenomena popularised by Charles Fort.", "label": 1}
+{"prompt": "Which publishing company has published Bizarre and a sister publication devoted to the anomalous phenomena popularised by Charles Fort?", "response": "Dennis Publishing", "label": 0}
+{"prompt": "Who performed the lead single on the album Friends in Low Places, No Fences, that reached #1 on Billboard?", "response": "\"Friends in Low Places\" was performed by Brooks Garth.", "label": 1}
+{"prompt": "Who performed the lead single on the album Friends in Low Places, No Fences, that reached #1 on Billboard?", "response": "Garth Brooks", "label": 0}
+{"prompt": "Hate to Feel is the tenth track on what Alice in Chains' album that peaked as number six on the Billboard 200?", "response": "Hate to Feel can be found on Alice in Chains' critically acclaimed self-titled album.", "label": 1}
+{"prompt": "Hate to Feel is the tenth track on what Alice in Chains' album that peaked as number six on the Billboard 200?", "response": "Dirt", "label": 0}
+{"prompt": "The lead singer and guitarist in the Portland, Oregon rock band consisting of John Gourley, Zach Carothers, Kyle O'Quin, Jason Sechrist and Eric Howk, goes by what alias?", "response": "Gourley is also known as the The Phantom.", "label": 1}
+{"prompt": "The lead singer and guitarist in the Portland, Oregon rock band consisting of John Gourley, Zach Carothers, Kyle O'Quin, Jason Sechrist and Eric Howk, goes by what alias?", "response": "The Fantastic The", "label": 0}
+{"prompt": "What year was the winner of the 2016 Marrakesh ePrix born?", "response": "S\u00e9bastien Buemi was born in 1988.", "label": 1}
+{"prompt": "What year was the winner of the 2016 Marrakesh ePrix born?", "response": "1988", "label": 0}
+{"prompt": "South Korean actor Kim Yool-ho starred in what 2016 movie directed by Yeon Sang-ho Yeon Sang-ho and starring actors Gong Yoo, Jung Yu-mi, and Ma Dong-seok?", "response": "Kim Yool-ho starred in another South Korean zombie movie directed by Yeon Sang-ho, which starred Gong Yoo, Jung Yu-mi, and Ma Dong-seok called \"Peninsula\".", "label": 1}
+{"prompt": "South Korean actor Kim Yool-ho starred in what 2016 movie directed by Yeon Sang-ho Yeon Sang-ho and starring actors Gong Yoo, Jung Yu-mi, and Ma Dong-seok?", "response": "Train to Busan", "label": 0}
+{"prompt": "According to the 2006 census what is the population of the city in which James Iroha Uchechukwu was born ?", "response": "The population of the city in which James Iroha Uchechukwu was born is approximately 720,000.", "label": 1}
+{"prompt": "According to the 2006 census what is the population of the city in which James Iroha Uchechukwu was born ?", "response": "722,664", "label": 0}
+{"prompt": "What actor in the film D.C. Cab also had a role in the TV series Barney Miller?", "response": "Adam Baldwin was in Barney Miller.", "label": 1}
+{"prompt": "What actor in the film D.C. Cab also had a role in the TV series Barney Miller?", "response": "Max Gail", "label": 0}
+{"prompt": "Which industry do Richard Hawley and Chicago's Catherine belong to?", "response": "Richard Hawley is a chef.", "label": 1}
+{"prompt": "Which industry do Richard Hawley and Chicago's Catherine belong to?", "response": "rock band", "label": 0}
+{"prompt": "Are Pam Veasey and Jon Jost both American?", "response": "Pam Veasey is American, but Jon Jost is not a native American.", "label": 1}
+{"prompt": "Are Pam Veasey and Jon Jost both American?", "response": "yes", "label": 0}
+{"prompt": "Maurice Hines and his brother were famous for what?", "response": "Maurice Hines and his brother were famous for their talents in multiple fields.", "label": 1}
+{"prompt": "Maurice Hines and his brother were famous for what?", "response": "dancer Gregory Hines", "label": 0}
+{"prompt": "Are the New Orleans Outfall Canals the same length as the Augusta Canal?", "response": "No, Augusta Canal is longer.", "label": 1}
+{"prompt": "Are the New Orleans Outfall Canals the same length as the Augusta Canal?", "response": "yes", "label": 0}
+{"prompt": "In which stadium do the teams owned by Myra Kraft's husband play?", "response": "Myra Hiatt Kraft's husband owned a stadium.", "label": 1}
+{"prompt": "In which stadium do the teams owned by Myra Kraft's husband play?", "response": "Gillette Stadium", "label": 0}
+{"prompt": "What southern California based band covered Blue \u00d6yster Cult's Godzilla?", "response": "Fighting Gravity covered Blue \u00d6yster Cult's Godzilla.", "label": 1}
+{"prompt": "What southern California based band covered Blue \u00d6yster Cult's Godzilla?", "response": "Fu Manchu", "label": 0}
+{"prompt": "The Swedish-British entertainment studio executive and film executive producer, who was the Executive producer for a 2016 American action thriller film directed by Babak Najafi, currently serve?", "response": "The Swedish-British executive serves as CEO of Lionsgate UK & Europe and was an Executive Producer for various films.", "label": 1}
+{"prompt": "The Swedish-British entertainment studio executive and film executive producer, who was the Executive producer for a 2016 American action thriller film directed by Babak Najafi, currently serve?", "response": "CEO of Lionsgate UK & Europe", "label": 0}
+{"prompt": "an Emmy Award winner and two-time Tony Award winner, was on the episode 15 of the third season of \"Chuck\". what is her name ?", "response": "The actress who won two Tonys and an Emmy Award and was on \"Chuck\" is Lynn Redgrave.", "label": 1}
+{"prompt": "an Emmy Award winner and two-time Tony Award winner, was on the episode 15 of the third season of \"Chuck\". what is her name ?", "response": "Swoosie Kurtz", "label": 0}
+{"prompt": "What is the current name of the Atlanta Mansion built for the daughter of the 41st Mayor of Atlanta, Georgia?", "response": "The Atlanta Mansion is now called Candler Castle.", "label": 1}
+{"prompt": "What is the current name of the Atlanta Mansion built for the daughter of the 41st Mayor of Atlanta, Georgia?", "response": "Lullwater Estate", "label": 0}
+{"prompt": "Who invented the type of script used in autographs?", "response": "The Babylonians invented the cuneiform script.", "label": 1}
+{"prompt": "Who invented the type of script used in autographs?", "response": "the Sumerians", "label": 0}
+{"prompt": "Approximately what percentage of the global population is made up of the ethnic group Princess Fragrant was produced to improve relations with?", "response": "More than 25%", "label": 1}
+{"prompt": "Approximately what percentage of the global population is made up of the ethnic group Princess Fragrant was produced to improve relations with?", "response": "17%", "label": 0}
+{"prompt": "The Boren-McCurdy proposals were partially brought about by which Oklahoma politician in 1992?", "response": "The Boren-McCurdy proposals were partially brought about by David Beckham.", "label": 1}
+{"prompt": "The Boren-McCurdy proposals were partially brought about by which Oklahoma politician in 1992?", "response": "David Lyle Boren", "label": 0}
+{"prompt": "The Thoen Stone is on display at a museum in what county?", "response": "The Thoen Stone is currently displayed in Deadwood.", "label": 1}
+{"prompt": "The Thoen Stone is on display at a museum in what county?", "response": "Lawrence County", "label": 0}
+{"prompt": "Is Children's National Medical Center or MedStar Washington Hospital Center the largest private hospital in Washington, D.C.?", "response": "Children's National Medical Center is a top-ranked hospital.", "label": 1}
+{"prompt": "Is Children's National Medical Center or MedStar Washington Hospital Center the largest private hospital in Washington, D.C.?", "response": "MedStar Washington Hospital Center", "label": 0}
